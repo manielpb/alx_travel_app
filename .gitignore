@@ -21,3 +21,15 @@ Thumbs.db
 
 # Environment variables
 .env
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+*.log
